@@ -26,7 +26,7 @@ export const products: Product[] = [
     description:
       "A lightweight daily trainer with a springy foam midsole and a breathable knit upper.",
     specs: ["Knit upper", "Foam midsole", "320g per shoe", "Unisex sizing"],
-    image: "/products/wave-runner.svg",
+    image: "/shipyard/products/wave-runner.svg",
   },
   {
     id: "pulse-buds",
@@ -39,7 +39,7 @@ export const products: Product[] = [
     description:
       "Compact earbuds with active noise cancellation and an eight-hour battery.",
     specs: ["Active noise cancel", "8h battery", "USB-C case", "IPX4 sweatproof"],
-    image: "/products/pulse-buds.svg",
+    image: "/shipyard/products/pulse-buds.svg",
   },
   {
     id: "cloud-watch",
@@ -52,7 +52,7 @@ export const products: Product[] = [
     description:
       "A modern smartwatch with health tracking and a beautiful display.",
     specs: ["AMOLED display", "Heart rate tracking", "Water resistant", "Long battery life"],
-    image: "/products/cloud-watch.svg",
+    image: "/shipyard/products/cloud-watch.svg",
   },
   {
     id: "nova-speaker",
@@ -65,7 +65,7 @@ export const products: Product[] = [
     description:
       "A portable Bluetooth speaker with rich sound and deep bass.",
     specs: ["Bluetooth 5.3", "12-hour battery", "USB-C charging", "Portable design"],
-    image: "/products/nova-speaker.svg",
+    image: "/shipyard/products/nova-speaker.svg",
   },
   {
     id: "pixel-camera",
@@ -78,7 +78,7 @@ export const products: Product[] = [
     description:
       "A compact digital camera for capturing everyday memories.",
     specs: ["High-resolution sensor", "HD video", "Compact design", "Rechargeable battery"],
-    image: "/products/pixel-camera.svg",
+    image: "/shipyard/products/pixel-camera.svg",
   },
   {
     id: "street-flex",
@@ -91,7 +91,7 @@ export const products: Product[] = [
     description:
       "Comfortable everyday sneakers with a flexible sole.",
     specs: ["Breathable upper", "Flexible sole", "Lightweight design", "Unisex sizing"],
-    image: "/products/street-flex.svg",
+    image: "/shipyard/products/street-flex.svg",
   },
 ];
 

@@ -1,1 +1,9 @@
-pulse-buds.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+<rect width="600" height="400" rx="24" fill="#eee4ff"/>
+<rect x="190" y="190" width="220" height="130" rx="55" fill="#a06cff" stroke="#39205f" stroke-width="9"/>
+<path d="M250 190 V130 Q250 90 290 90 Q330 90 330 130 V190" fill="none" stroke="#39205f" stroke-width="18"/>
+<rect x="230" y="95" width="45" height="105" rx="22" fill="#fff" stroke="#39205f" stroke-width="8"/>
+<rect x="325" y="95" width="45" height="105" rx="22" fill="#fff" stroke="#39205f" stroke-width="8"/>
+<circle cx="252" cy="140" r="8" fill="#a06cff"/><circle cx="347" cy="140" r="8" fill="#a06cff"/>
+<path d="M270 250 Q300 230 330 250" fill="none" stroke="#fff" stroke-width="8"/>
+</svg>

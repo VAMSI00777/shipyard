@@ -1,1 +1,9 @@
-pixel-camera.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+<rect width="600" height="400" rx="24" fill="#e1e9f0"/>
+<rect x="115" y="115" width="370" height="205" rx="35" fill="#35485d" stroke="#17283a" stroke-width="10"/>
+<path d="M205 115 L235 75 H345 L375 115" fill="#526b85" stroke="#17283a" stroke-width="9"/>
+<circle cx="300" cy="218" r="82" fill="#9db6c9" stroke="#17283a" stroke-width="12"/>
+<circle cx="300" cy="218" r="55" fill="#263e57" stroke="#d9e7f1" stroke-width="8"/>
+<circle cx="300" cy="218" r="25" fill="#7db8d8"/>
+<circle cx="430" cy="155" r="13" fill="#ffcf70"/>
+</svg>
